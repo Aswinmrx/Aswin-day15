@@ -1,0 +1,21 @@
+Assignment 15
+
+Que 1: What is JavaScript? Write a simple script.
+
+ANS :a) JavaScript is a programing language used to make website interactive and dynamic.it runs in the browser and allows you to do things like :
+      * Show alters and messages.
+      * Validation forms.
+      * change content without reloading the page.
+      * create animation and games.
+
+     b) It is one of the core technology of web development (along with HTML and CSS).
+
+Que 3: Write single-line and multi-line comments ?
+
+ANS : In JavaScript, comments are used to explain code or make it easier to understand. they are ignored when the code runs.
+
+Single-line : Use // for a single-line comment = console.log("Hello Js") 
+Multi-line  : Use /**/ for multi-line comment = console.log("Hello Js")
+
+single-line : Short explanation.
+multi-line : Longer description or notes.
